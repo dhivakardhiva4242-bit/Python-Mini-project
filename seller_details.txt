@@ -1,0 +1,2 @@
+User ID: 1001 |Name: Dhiva |Mobile: 555666|Item ID: 2026 |Item name: PC |Starting price: 100000.0 |Auction active: True
+User ID: 1001 |Name: bob |Mobile: 55|Item ID: 101 |Item name: pc |Starting price: 2000.0 |Auction active: True
